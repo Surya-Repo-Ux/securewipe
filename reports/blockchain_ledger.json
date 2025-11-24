@@ -1,0 +1,223 @@
+[
+    {
+        "index": 1,
+        "timestamp": 1757520255.874356,
+        "data": {
+            "device_model": "VBOX HARDDISK",
+            "device_size": "50.1G",
+            "wipe_method": "Multi-Pass Overwrite (HDD)",
+            "wipe_status": "Success (Simulated)",
+            "timestamp_utc": "2025-09-10T16:04:15Z"
+        },
+        "previous_hash": "0",
+        "hash": "7f6fdc99e903d6c83f9187340aff21d28f12750a911114e5541deb37e841ba98"
+    },
+    {
+        "index": 2,
+        "timestamp": 1757561872.3071582,
+        "data": {
+            "device_model": "VBOX HARDDISK",
+            "device_size": "50.1G",
+            "wipe_method": "Multi-Pass Overwrite (HDD)",
+            "wipe_status": "Success (Simulated)",
+            "timestamp_utc": "2025-09-11T03:37:52Z"
+        },
+        "previous_hash": "7f6fdc99e903d6c83f9187340aff21d28f12750a911114e5541deb37e841ba98",
+        "hash": "08fb2e9bf66550ae1230be19588e17bf9934bbd6cdb0462664000e9affde1d91"
+    },
+    {
+        "index": 3,
+        "timestamp": 1757561947.8292015,
+        "data": {
+            "device_model": "VBOX HARDDISK",
+            "device_size": "50.1G",
+            "wipe_method": "Multi-Pass Overwrite (HDD)",
+            "wipe_status": "Success (Simulated)",
+            "timestamp_utc": "2025-09-11T03:39:07Z"
+        },
+        "previous_hash": "08fb2e9bf66550ae1230be19588e17bf9934bbd6cdb0462664000e9affde1d91",
+        "hash": "0f3182f704fa0e58e77390950389be38731cd2451891e49b4d7aa875992f6c18"
+    },
+    {
+        "index": 4,
+        "timestamp": 1757565227.0652714,
+        "data": {
+            "device_model": "VBOX HARDDISK",
+            "device_size": "50.1G",
+            "wipe_method": "Multi-Pass Overwrite (HDD)",
+            "wipe_status": "Success (Simulated)",
+            "timestamp_utc": "2025-09-11T04:33:47Z"
+        },
+        "previous_hash": "0f3182f704fa0e58e77390950389be38731cd2451891e49b4d7aa875992f6c18",
+        "hash": "0d40ad4685639ac1758d690ccffc12cca78691cabba0537cda584b36b7da87b2"
+    },
+    {
+        "index": 5,
+        "timestamp": 1757577710.9697514,
+        "data": {
+            "device_model": "Generic Drive",
+            "device_size": "0.0G",
+            "wipe_method": "ATA Secure Erase (SSD)",
+            "wipe_status": "Success (Simulated)",
+            "timestamp_utc": "2025-09-11T08:01:50Z"
+        },
+        "previous_hash": "0d40ad4685639ac1758d690ccffc12cca78691cabba0537cda584b36b7da87b2",
+        "hash": "58d533463e765ff92068a1a6c0d042a84ffd4371b45855a1aa4dfd4b6b773994"
+    },
+    {
+        "index": 6,
+        "timestamp": 1757580889.2315273,
+        "data": {
+            "device_model": "Ultra",
+            "device_size": "28.6G",
+            "wipe_method": "ATA Secure Erase (SSD)",
+            "wipe_status": "Success (Simulated)",
+            "timestamp_utc": "2025-09-11T08:54:49Z"
+        },
+        "previous_hash": "58d533463e765ff92068a1a6c0d042a84ffd4371b45855a1aa4dfd4b6b773994",
+        "hash": "dabbe3b2dd9cff0ee3c61ab7ff7191e560d46f4e9ccd02b29d3ce9f2e2b7b856"
+    },
+    {
+        "index": 7,
+        "timestamp": 1757589440.4111288,
+        "data": {
+            "device_model": "TransMemory",
+            "device_size": "14.4G",
+            "wipe_method": "Multi-Pass Overwrite (HDD)",
+            "wipe_status": "Success (Live Wipe)",
+            "timestamp_utc": "2025-09-11T11:17:20Z"
+        },
+        "previous_hash": "dabbe3b2dd9cff0ee3c61ab7ff7191e560d46f4e9ccd02b29d3ce9f2e2b7b856",
+        "hash": "d1aa059d2c0219737c6611eb717377d17e3dfeca22b65c1fa23da22132902afe"
+    },
+    {
+        "index": 8,
+        "timestamp": 1757589516.7623997,
+        "data": {
+            "device_model": "TransMemory",
+            "device_size": "14.4G",
+            "wipe_method": "Multi-Pass Overwrite (HDD)",
+            "wipe_status": "Success (Live Wipe)",
+            "timestamp_utc": "2025-09-11T11:18:36Z"
+        },
+        "previous_hash": "d1aa059d2c0219737c6611eb717377d17e3dfeca22b65c1fa23da22132902afe",
+        "hash": "7265d537c2594a7d8a58dc8d229941b6488f4e3f044631d4c45eecfa62246c80"
+    },
+    {
+        "index": 9,
+        "timestamp": 1757589768.1016393,
+        "data": {
+            "device_model": "TransMemory",
+            "device_size": "14.4G",
+            "wipe_method": "Multi-Pass Overwrite (HDD)",
+            "wipe_status": "Success (Live Wipe)",
+            "timestamp_utc": "2025-09-11T11:22:48Z"
+        },
+        "previous_hash": "7265d537c2594a7d8a58dc8d229941b6488f4e3f044631d4c45eecfa62246c80",
+        "hash": "cf49948b667075d97cb87c874d13e7a9a3e0e366af9b90cb390abbcf1d669ddc"
+    },
+    {
+        "index": 10,
+        "timestamp": 1757589945.4204597,
+        "data": {
+            "device_model": "TransMemory",
+            "device_size": "14.4G",
+            "wipe_method": "Multi-Pass Overwrite (HDD)",
+            "wipe_status": "Success (Live Wipe)",
+            "timestamp_utc": "2025-09-11T11:25:45Z"
+        },
+        "previous_hash": "cf49948b667075d97cb87c874d13e7a9a3e0e366af9b90cb390abbcf1d669ddc",
+        "hash": "6e6b5cd5363f31ad5b73641753708c1c2510c72216805df97601cfb481583ffa"
+    },
+    {
+        "index": 11,
+        "timestamp": 1757590282.3574762,
+        "data": {
+            "device_model": "TransMemory",
+            "device_size": "14.4G",
+            "wipe_method": "Multi-Pass Overwrite (HDD)",
+            "wipe_status": "Success (Live Wipe)",
+            "timestamp_utc": "2025-09-11T11:31:22Z"
+        },
+        "previous_hash": "6e6b5cd5363f31ad5b73641753708c1c2510c72216805df97601cfb481583ffa",
+        "hash": "f2001805d2f61fe4748f3d323811d43b127ad97f50b97128f107a7b4463abe1e"
+    },
+    {
+        "index": 12,
+        "timestamp": 1757590498.3339384,
+        "data": {
+            "device_model": "TransMemory",
+            "device_size": "14.4G",
+            "wipe_method": "Multi-Pass Overwrite (HDD)",
+            "wipe_status": "Success (Live Wipe)",
+            "timestamp_utc": "2025-09-11T11:34:58Z"
+        },
+        "previous_hash": "f2001805d2f61fe4748f3d323811d43b127ad97f50b97128f107a7b4463abe1e",
+        "hash": "02166469cb62ac8699b2a7f4539d338beb2d2e00b758ef392146f5fc10f988fd"
+    },
+    {
+        "index": 13,
+        "timestamp": 1757615844.4486022,
+        "data": {
+            "device_model": "Generic Drive",
+            "device_size": "14.4G",
+            "wipe_method": "ATA Secure Erase (SSD)",
+            "wipe_status": "Success (Live Wipe)",
+            "timestamp_utc": "2025-09-11T18:37:24Z"
+        },
+        "previous_hash": "02166469cb62ac8699b2a7f4539d338beb2d2e00b758ef392146f5fc10f988fd",
+        "hash": "7a88f03fe61feff2b8a9d218322f5f2fc2370e18afefc15f7ba0a102e8c3b20c"
+    },
+    {
+        "index": 14,
+        "timestamp": 1757615920.0548022,
+        "data": {
+            "device_model": "Generic Drive",
+            "device_size": "14.4G",
+            "wipe_method": "ATA Secure Erase (SSD)",
+            "wipe_status": "Success (Live Wipe)",
+            "timestamp_utc": "2025-09-11T18:38:40Z"
+        },
+        "previous_hash": "7a88f03fe61feff2b8a9d218322f5f2fc2370e18afefc15f7ba0a102e8c3b20c",
+        "hash": "d7d4fdc0c2d94883d05a6fdf67e56ba882f0d5aae4d5d2201e74713bf1c1d70b"
+    },
+    {
+        "index": 15,
+        "timestamp": 1757615948.2080536,
+        "data": {
+            "device_model": "Generic Drive",
+            "device_size": "14.4G",
+            "wipe_method": "ATA Secure Erase (SSD)",
+            "wipe_status": "Success (Live Wipe)",
+            "timestamp_utc": "2025-09-11T18:39:08Z"
+        },
+        "previous_hash": "d7d4fdc0c2d94883d05a6fdf67e56ba882f0d5aae4d5d2201e74713bf1c1d70b",
+        "hash": "d6b7a1c341609f29271e948219c9b5aa4ed9f6ec02b43b57e1fbc1e72481af43"
+    },
+    {
+        "index": 16,
+        "timestamp": 1757617205.2367778,
+        "data": {
+            "device_model": "Generic Drive",
+            "device_size": "14.4G",
+            "wipe_method": "Full Destructive Wipe (Diskpart)",
+            "wipe_status": "Success (Live Wipe)",
+            "timestamp_utc": "2025-09-11T19:00:05Z"
+        },
+        "previous_hash": "d6b7a1c341609f29271e948219c9b5aa4ed9f6ec02b43b57e1fbc1e72481af43",
+        "hash": "41b1ee01fbfb3fb00df2e5db5fcefe62501a2af4de9cf8ee63162c1cb414644c"
+    },
+    {
+        "index": 17,
+        "timestamp": 1757617329.3450358,
+        "data": {
+            "device_model": "Generic Drive",
+            "device_size": "14.4G",
+            "wipe_method": "Full Destructive Wipe (Diskpart)",
+            "wipe_status": "Success (Live Wipe)",
+            "timestamp_utc": "2025-09-11T19:02:09Z"
+        },
+        "previous_hash": "41b1ee01fbfb3fb00df2e5db5fcefe62501a2af4de9cf8ee63162c1cb414644c",
+        "hash": "e77b7e9a0a1ca89f671b15b33b57aa37db7057edad4668bb4e07b5732cc6712a"
+    }
+]

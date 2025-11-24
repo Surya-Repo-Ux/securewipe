@@ -1,0 +1,14 @@
+#!/bin/bash
+mkdir -p /opt/SecureWipe
+cp -r /build/* /opt/SecureWipe/
+python3 -m pip install -r /opt/SecureWipe/requirements.txt --break-system-packages
+cat << EOT > /home/user/Desktop/SecureWipe.desktop
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=SecureWipe
+Exec=python3 /opt/SecureWipe/main.py
+Icon=utilities-terminal
+Terminal=true
+EOT
+chmod +x /home/user/Desktop/SecureWipe.desktop

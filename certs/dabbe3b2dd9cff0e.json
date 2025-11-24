@@ -1,0 +1,13 @@
+{
+    "index": 6,
+    "timestamp": 1757580889.2315273,
+    "data": {
+        "device_model": "Ultra",
+        "device_size": "28.6G",
+        "wipe_method": "ATA Secure Erase (SSD)",
+        "wipe_status": "Success (Simulated)",
+        "timestamp_utc": "2025-09-11T08:54:49Z"
+    },
+    "previous_hash": "58d533463e765ff92068a1a6c0d042a84ffd4371b45855a1aa4dfd4b6b773994",
+    "hash": "dabbe3b2dd9cff0ee3c61ab7ff7191e560d46f4e9ccd02b29d3ce9f2e2b7b856"
+}

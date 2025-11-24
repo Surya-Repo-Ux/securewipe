@@ -1,0 +1,13 @@
+{
+    "index": 3,
+    "timestamp": 1757561947.8292015,
+    "data": {
+        "device_model": "VBOX HARDDISK",
+        "device_size": "50.1G",
+        "wipe_method": "Multi-Pass Overwrite (HDD)",
+        "wipe_status": "Success (Simulated)",
+        "timestamp_utc": "2025-09-11T03:39:07Z"
+    },
+    "previous_hash": "08fb2e9bf66550ae1230be19588e17bf9934bbd6cdb0462664000e9affde1d91",
+    "hash": "0f3182f704fa0e58e77390950389be38731cd2451891e49b4d7aa875992f6c18"
+}

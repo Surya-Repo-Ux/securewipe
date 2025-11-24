@@ -1,0 +1,13 @@
+{
+    "index": 10,
+    "timestamp": 1757589945.4204597,
+    "data": {
+        "device_model": "TransMemory",
+        "device_size": "14.4G",
+        "wipe_method": "Multi-Pass Overwrite (HDD)",
+        "wipe_status": "Success (Live Wipe)",
+        "timestamp_utc": "2025-09-11T11:25:45Z"
+    },
+    "previous_hash": "cf49948b667075d97cb87c874d13e7a9a3e0e366af9b90cb390abbcf1d669ddc",
+    "hash": "6e6b5cd5363f31ad5b73641753708c1c2510c72216805df97601cfb481583ffa"
+}

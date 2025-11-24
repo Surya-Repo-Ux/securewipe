@@ -1,0 +1,5 @@
+cryptography
+reportlab
+qrcode
+flask
+psutil

@@ -1,0 +1,13 @@
+{
+    "index": 5,
+    "timestamp": 1757577710.9697514,
+    "data": {
+        "device_model": "Generic Drive",
+        "device_size": "0.0G",
+        "wipe_method": "ATA Secure Erase (SSD)",
+        "wipe_status": "Success (Simulated)",
+        "timestamp_utc": "2025-09-11T08:01:50Z"
+    },
+    "previous_hash": "0d40ad4685639ac1758d690ccffc12cca78691cabba0537cda584b36b7da87b2",
+    "hash": "58d533463e765ff92068a1a6c0d042a84ffd4371b45855a1aa4dfd4b6b773994"
+}

@@ -1,0 +1,2 @@
+#!/bin/sh
+lb config noauto     --distribution "jammy"     --archive-areas "main restricted universe multiverse"     --dpkg-divert "false"     "$@"

@@ -1,0 +1,13 @@
+{
+    "index": 16,
+    "timestamp": 1757617205.2367778,
+    "data": {
+        "device_model": "Generic Drive",
+        "device_size": "14.4G",
+        "wipe_method": "Full Destructive Wipe (Diskpart)",
+        "wipe_status": "Success (Live Wipe)",
+        "timestamp_utc": "2025-09-11T19:00:05Z"
+    },
+    "previous_hash": "d6b7a1c341609f29271e948219c9b5aa4ed9f6ec02b43b57e1fbc1e72481af43",
+    "hash": "41b1ee01fbfb3fb00df2e5db5fcefe62501a2af4de9cf8ee63162c1cb414644c"
+}
